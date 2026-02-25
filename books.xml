@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<!DOCTYPE books SYSTEM "books.dtd">
+
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="books.xsd">
+
+    <book>
+        <title>The Guide</title>
+        <author>R. K. Narayan</author>
+        <isbn>9788172235911</isbn>
+        <publisher>Indian Thought Publications</publisher>
+        <edition>1</edition>
+        <price>350</price>
+    </book>
+
+    <book>
+        <title>Train to Pakistan</title>
+        <author>Khushwant Singh</author>
+        <isbn>9780143065883</isbn>
+        <publisher>Penguin India</publisher>
+        <edition>2</edition>
+        <price>399</price>
+    </book>
+
+    <book>
+        <title>The God of Small Things</title>
+        <author>Arundhati Roy</author>
+        <isbn>9780679457312</isbn>
+        <publisher>IndiaInk</publisher>
+        <edition>1</edition>
+        <price>450</price>
+    </book>
+
+    <book>
+        <title>Wings of Fire</title>
+        <author>A. P. J. Abdul Kalam</author>
+        <isbn>9788173711469</isbn>
+        <publisher>Universities Press</publisher>
+        <edition>1</edition>
+        <price>300</price>
+    </book>
+
+    <book>
+        <title>Five Point Someone</title>
+        <author>Chetan Bhagat</author>
+        <isbn>9788129135496</isbn>
+        <publisher>Rupa Publications</publisher>
+        <edition>1</edition>
+        <price>250</price>
+    </book>
+
+</books>
